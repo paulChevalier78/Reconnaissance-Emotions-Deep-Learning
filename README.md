@@ -1,4 +1,6 @@
-# UniMER — Reconnaissance des émotions dans les dialogues Ferdinand DELOISON, Paul CHEVALIER, Mathis CAUCHIE et Elias MOUSSOUNI
+# UniMER — Reconnaissance des émotions dans les dialogues 
+
+#Ferdinand DELOISON, Paul CHEVALIER, Mathis CAUCHIE et Elias MOUSSOUNI
 
 Projet académique Data-IA consacré à une reproduction expérimentale, en modalité textuelle, de certains mécanismes de l'approche UniMER sur le jeu de données MELD (*Multimodal EmotionLines Dataset*).
 
