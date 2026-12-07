@@ -1,5 +1,10 @@
 # UniMER — Reconnaissance des émotions dans les dialogues
 
+Ferdinand DELOISON
+Paul CHEVALIER
+Mathis CAUCHIE
+Elias MOUSSOUNI
+
 Projet académique Data-IA consacré à une reproduction expérimentale, en modalité textuelle, de certains mécanismes de l'approche UniMER sur le jeu de données MELD (*Multimodal EmotionLines Dataset*).
 
 L'objectif est d'étudier l'apport d'une adaptation efficace en paramètres (LoRA) et d'un mécanisme d'attention par prototypes pour la classification de sept émotions dans des conversations.
